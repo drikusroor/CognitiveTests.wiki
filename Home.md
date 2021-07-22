@@ -1,1 +1,1 @@
-Welcome to the CognitiveTests wiki!
+Welcome to the CognitiveTests wiki v2!
